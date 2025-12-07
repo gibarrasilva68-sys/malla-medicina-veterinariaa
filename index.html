@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Malla Interactiva</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f3f3f3;
+      padding: 20px;
+    }
+    .contenedor {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+    .ramo {
+      background: white;
+      border: 2px solid #333;
+      padding: 12px;
+      text-align: center;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 8px;
+    }
+    .ramo.aprobado {
+      background: #b2f2bb;
+      text-decoration: line-through;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+<h1>📚 Malla Medicina Veterinaria</h1>
+
+<div class="contenedor">
+  <div class="ramo" onclick="toggle(this)">Anatomía</div>
+  <div class="ramo" onclick="toggle(this)">Biología</div>
+  <div class="ramo" onclick="toggle(this)">Química</div>
+  <div class="ramo" onclick="toggle(this)">Fisiología</div>
+</div>
+
+<script>
+  function toggle(elemento) {
+    elemento.classList.toggle("aprobado");
+  }
+</script>
+
+</body>
+</html>
